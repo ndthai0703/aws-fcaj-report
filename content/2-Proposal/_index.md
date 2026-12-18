@@ -28,7 +28,7 @@ Instead of digging through chat history or phone albums before an appointment, e
 ### 3. Solution Architecture
 Everything runs in `ap-southeast-1` (Singapore) behind one **Amazon CloudFront** URL. Static files load from **Amazon S3** using Origin Access Control, while `/api/*` calls go to **Amazon API Gateway** (HTTP API). Private routes check the user's Cognito JWT token first, then pass the request to the Python **AWS Lambda** container. Lambda reads and writes visit data in **Amazon DynamoDB**, keeps private uploads in a separate S3 path, and grabs the AI provider key from **Systems Manager Parameter Store**. If email reminders are turned on, **EventBridge** pings a second Lambda every minute to send due reminders via **Amazon SES**.
 
-![AWS Architecture](/images/2-Proposal/architecture_aws.png)
+![AWS Architecture](/aws-fcaj-report/images/2-Proposal/architecture_aws.png)
 
 ### AWS Services Used
 - **CloudFront & S3**: CloudFront serves the site over HTTPS and routes `/api/*` traffic. S3 keeps the public `web/` files separate from private `uploads/` and `family/` folders.
