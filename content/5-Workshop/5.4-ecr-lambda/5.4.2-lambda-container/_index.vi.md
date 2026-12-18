@@ -14,4 +14,4 @@ pre: " <b> 5.4.2. </b> "
    - `COGNITO_ISSUER`, `COGNITO_CLIENT_ID`, `COGNITO_DOMAIN`
    - `VLM_MODE=qwen-api`, `QWEN_BASE_URL`, `QWEN_MODEL`, `QWEN_KEY_PARAMETER`
 
-![AWS ECR Lambda](/images/5-Workshop/5.4-ecr-lambda/5.4.2-lambda-container/aws_ecr_lambda.png)
+![AWS ECR Lambda](/aws-fcaj-report/images/5-Workshop/5.4-ecr-lambda/5.4.2-lambda-container/aws_ecr_lambda.png)

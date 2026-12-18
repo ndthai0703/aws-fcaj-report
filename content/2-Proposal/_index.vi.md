@@ -28,7 +28,7 @@ Thay vì phải tìm kiếm trong lịch sử trò chuyện hoặc album điện
 ### 3. Kiến trúc giải pháp
 Toàn bộ hệ thống chạy tại `ap-southeast-1` (Singapore) phía sau một URL **Amazon CloudFront**. Các tệp tĩnh được tải từ **Amazon S3** bằng Origin Access Control, trong khi các yêu cầu `/api/*` được chuyển đến **Amazon API Gateway** (HTTP API). Các route riêng tư kiểm tra JWT token của Cognito trước, sau đó chuyển yêu cầu đến container Python **AWS Lambda**. Lambda đọc và ghi dữ liệu lần khám trong **Amazon DynamoDB**, lưu các tệp tải lên riêng tư tại một đường dẫn S3 riêng và lấy khóa của nhà cung cấp AI từ **Systems Manager Parameter Store**. Nếu bật lời nhắc email, **EventBridge** sẽ gọi một Lambda thứ hai mỗi phút để gửi các lời nhắc đến hạn qua **Amazon SES**.
 
-![Kiến trúc AWS](/images/2-Proposal/architecture_aws.png)
+![Mô tả ảnh](/aws-fcaj-report/images/2-Proposal/architecture_aws.png)
 
 ### Các dịch vụ AWS được sử dụng
 - **CloudFront và S3**: CloudFront phân phối website qua HTTPS và định tuyến lưu lượng `/api/*`. S3 tách các tệp công khai trong `web/` khỏi các thư mục riêng tư `uploads/` và `family/`.

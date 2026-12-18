@@ -14,6 +14,6 @@ pre: " <b> 5.3. </b> "
 ### 2. Verify Account & Profile Isolation
 After deploying the frontend, I registered two separate test accounts in incognito windows and created two family profiles under Account 1. Each profile only listed its own visits, and Account 2 could not access Account 1's records or S3 uploads.
 
-![AWS Cognito](/images/5-Workshop/5.3-cognito/aws_cognito_1.png)
-![AWS Cognito](/images/5-Workshop/5.3-cognito/aws_cognito_2.png)
+![AWS Cognito](/aws-fcaj-report/images/5-Workshop/5.3-cognito/aws_cognito_1.png)
+![AWS Cognito](/aws-fcaj-report/images/5-Workshop/5.3-cognito/aws_cognito_2.png)
 

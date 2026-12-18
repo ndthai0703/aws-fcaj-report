@@ -26,5 +26,5 @@ After taking all screenshots, I deleted the test resources in order from the AWS
 5. **ECR, Cognito & Parameter Store:** Deleted the ECR repository images/repo, Cognito User Pool, and `/medivqa-workshop/groq-api-key` parameter.
 6. **Billing:** Checked **Billing and Cost Management** in `ap-southeast-1` to confirm `$0.00` active charges.
 
-![AWS 5.6](/images/5-Workshop/5.5-api-cloudfront/aws_5-6-1.png)
-![AWS 5.6](/images/5-Workshop/5.6-verify-cleanup/aws_5-6-2.png)
+![AWS 5.6](/aws-fcaj-report/images/5-Workshop/5.5-api-cloudfront/aws_5-6-1.png)
+![AWS 5.6](/aws-fcaj-report/images/5-Workshop/5.6-verify-cleanup/aws_5-6-2.png)

@@ -18,6 +18,6 @@ Key takeaways:
 * **Application performance:** The export process uses Point-in-Time Recovery (PITR) backups without consuming the live table's read capacity.
 * **Data privacy:** Sensitive information, such as customer email addresses and phone numbers, can be excluded before sharing exported data.
 
-![Mô tả ảnh](/images/3-BlogsPosted/3.1-Blog1/blog3-1.jpg)
+![Ảnh minh họa](/aws-fcaj-report/images/3-BlogsPosted/3.1-Blog1/hinh-anh.png)
 
 [Original article link: Introducing filtered export from Amazon DynamoDB to Amazon S3](https://aws.amazon.com/blogs/database/introducing-filtered-export-from-amazon-dynamodb-to-amazon-s3/)

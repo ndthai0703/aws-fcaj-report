@@ -21,6 +21,6 @@ pre: " <b> 5.5. </b> "
 ### 3. Test the Live Website and Vision Model
 I opened the CloudFront URL (`*.cloudfront.net`), signed in with Cognito, uploaded a sample photo outside the 35 reference images, and asked a question in Vietnamese. The app displayed the answer next to the original photo and rendered the bounding-box overlay properly (which can also be toggled off if the model mislabels a body part).
 
-![AWS API CLoudFront](/images/5-Workshop/5.5-api-cloudfront/aws_cf_1.png)
-![AWS API CLoudFront](/images/5-Workshop/5.5-api-cloudfront/aws_cf_2.png)
-![AWS API CLoudFront](/images/5-Workshop/5.5-api-cloudfront/aws_cf_3.png)
+![AWS API CLoudFront](/aws-fcaj-report/images/5-Workshop/5.5-api-cloudfront/aws_cf_1.png)
+![AWS API CLoudFront](/aws-fcaj-report/images/5-Workshop/5.5-api-cloudfront/aws_cf_2.png)
+![AWS API CLoudFront](/aws-fcaj-report/images/5-Workshop/5.5-api-cloudfront/aws_cf_3.png)

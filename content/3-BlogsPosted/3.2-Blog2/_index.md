@@ -18,3 +18,4 @@ Key takeaways:
 - Flexible data storage: Developers can also store execution records in Amazon S3 or DynamoDB for further analysis.
 
 [Original article link: Observing AWS Lambda durable functions with the Durable Execution Telemetry Exporter](https://aws.amazon.com/blogs/compute/observing-aws-lambda-durable-functions-with-the-durable-execution-telemetry-exporter/)
+    

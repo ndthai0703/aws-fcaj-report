@@ -26,5 +26,5 @@ Sau khi chụp tất cả ảnh màn hình, tôi đã xóa các tài nguyên th�
 5. **ECR, Cognito và Parameter Store:** Xóa image/repository ECR, Cognito User Pool và parameter `/medivqa-workshop/groq-api-key`.
 6. **Billing:** Kiểm tra **Billing and Cost Management** tại `ap-southeast-1` để xác nhận chi phí đang hoạt động là `$0.00`.
 
-![AWS 5.6](/images/5-Workshop/5.5-api-cloudfront/aws_5-6-1.png)
-![AWS 5.6](/images/5-Workshop/5.6-verify-cleanup/aws_5-6-2.png)
+![AWS 5.6](/aws-fcaj-report/images/5-Workshop/5.5-api-cloudfront/aws_5-6-1.png)
+![AWS 5.6](/aws-fcaj-report/images/5-Workshop/5.6-verify-cleanup/aws_5-6-2.png)

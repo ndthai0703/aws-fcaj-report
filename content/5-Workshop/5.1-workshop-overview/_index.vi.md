@@ -15,4 +15,4 @@ Thay vì thuê một máy chủ EC2 chạy 24/7, tôi xây dựng ứng dụng b
 - **Amazon DynamoDB + SSM Parameter Store:** DynamoDB lưu hồ sơ, các lần khám, cuộc trò chuyện và trạng thái lời nhắc; Parameter Store lưu khóa API của mô hình thị giác bên ngoài dưới dạng `SecureString`.
 - **Amazon EventBridge + Amazon SES (Tùy chọn):** Kiểm tra các lời nhắc dùng thuốc đến hạn mỗi phút và gửi email đến những người dùng Cognito đã xác thực.
 
-![Kiến trúc AWS](/images/5-Workshop/5.1-workshop-overview/architecture_aws.png)
+![Kiến trúc AWS](/aws-fcaj-report/images/5-Workshop/5.1-workshop-overview/architecture_aws.png)

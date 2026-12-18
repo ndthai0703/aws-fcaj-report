@@ -15,4 +15,4 @@ Instead of renting an EC2 instance that runs 24/7, I built the app on serverless
 - **Amazon DynamoDB + SSM Parameter Store:** DynamoDB stores profiles, visits, chats, and reminder statuses; Parameter Store holds the external vision model API key (`SecureString`).
 - **Amazon EventBridge + Amazon SES (Optional):** Checks due medication reminders every minute and emails verified Cognito users.
 
-![AWS Architecture](/images/5-Workshop/5.1-workshop-overview/architecture_aws.png)
+![AWS Architecture](/aws-fcaj-report/images/5-Workshop/5.1-workshop-overview/architecture_aws.png)

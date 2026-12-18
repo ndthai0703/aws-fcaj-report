@@ -17,4 +17,4 @@ pre: " <b> 5.4.1. </b> "
    docker push 053650398807.dkr.ecr.ap-southeast-1.amazonaws.com/medivqa-workshop-registry:latest
    ```
 
-![AWS ECR](/images/5-Workshop/5.4-ecr-lambda/5.4.1-parameter-store-ecr/aws_ecr.png)
+![AWS ECR](/aws-fcaj-report/images/5-Workshop/5.4-ecr-lambda/5.4.1-parameter-store-ecr/aws_ecr.png)

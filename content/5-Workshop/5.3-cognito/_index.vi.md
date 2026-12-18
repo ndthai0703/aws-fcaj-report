@@ -14,5 +14,5 @@ pre: " <b> 5.3. </b> "
 ### 2. Xác minh tài khoản và khả năng tách biệt hồ sơ
 Sau khi triển khai frontend, tôi đăng ký hai tài khoản thử nghiệm riêng biệt trong các cửa sổ ẩn danh và tạo hai hồ sơ gia đình trong Account 1. Mỗi hồ sơ chỉ hiển thị các lần khám của chính hồ sơ đó, đồng thời Account 2 không thể truy cập các bản ghi hoặc tệp tải lên S3 của Account 1.
 
-![AWS Cognito](/images/5-Workshop/5.3-cognito/aws_cognito_1.png)
-![AWS Cognito](/images/5-Workshop/5.3-cognito/aws_cognito_2.png)
+![AWS Cognito](/aws-fcaj-report/images/5-Workshop/5.3-cognito/aws_cognito_1.png)
+![AWS Cognito](/aws-fcaj-report/images/5-Workshop/5.3-cognito/aws_cognito_2.png)

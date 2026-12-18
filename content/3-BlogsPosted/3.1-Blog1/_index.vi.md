@@ -18,6 +18,6 @@ Các điểm chính cần nắm:
 * **Hiệu suất ứng dụng:** Quá trình xuất sử dụng bản sao lưu Point-in-Time Recovery (PITR) mà không tiêu tốn năng lực đọc của bảng đang hoạt động.
 * **Bảo mật dữ liệu:** Những thông tin nhạy cảm, chẳng hạn như địa chỉ email và số điện thoại của khách hàng, có thể được loại trừ trước khi chia sẻ dữ liệu đã xuất.
 
-![Mô tả ảnh](/images/3-BlogsPosted/3.1-Blog1/blog3-1.jpg)
+![Ảnh minh họa](/aws-fcaj-report/images/3-BlogsPosted/3.1-Blog1/hinh-anh.png)
 
 [Liên kết bài viết: Giới thiệu tính năng filtered export từ Amazon DynamoDB sang Amazon S3](https://aws.amazon.com/blogs/database/introducing-filtered-export-from-amazon-dynamodb-to-amazon-s3/)
