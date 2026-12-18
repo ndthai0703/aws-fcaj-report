@@ -28,7 +28,7 @@ chapter: false
 
 &emsp; **Internship Duration:** From 09/10/2026 to 17/12/2026
 
-![Your profile picture](/aws-fcaj-report/images/avatar.png)
+![Your profile picture](/images/avatar.png)
 
 ### Report Content
 

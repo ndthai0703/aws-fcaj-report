@@ -26,7 +26,7 @@ chapter: false
 &emsp; **Thời gian thực tập:** Từ ngày 09/10/2026 đến ngày 17/12/2026
 
 
-![Your profile picture](/aws-fcaj-report/images/avatar.png)
+![Your profile picture](/images/avatar.png)
 
 ### Nội dung báo cáo
 
